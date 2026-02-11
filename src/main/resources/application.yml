@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: springboot-workouts
+
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.orm.jdbc.bind: TRACE
+    org.springframework.jdbc.datasource: INFO
